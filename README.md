@@ -14,4 +14,3 @@ I write requests in plain language. One assistant writes, another reviews and bl
 ## Please note
 
 These tools are for **research only**. They only read public blockchain data, never sign or send transactions, and nothing they produce is **financial advice** or proof of wrongdoing. The optional Grok features are off by default and have not been live-tested with a real xAI key, so try them on a small example first.
--->
